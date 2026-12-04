@@ -129,7 +129,31 @@
 
   <section id="contact-form" class="form-container">
     <h3 class="align-center mb-4">Serving the Greater Tampa Bay Area</h3>
-    <p class="align-center mb-4">Please reach out to us via email and tell us about your dream indoor golf simulator. <br><br> We'll be in touch soon! No sales pitch and no obligation.<br><br><a href="mailto:sales@betterthanpargolf.com">sales@betterthanpargolf.com</a></p>
+    <p class="align-center mb-4">Tell us about your dream indoor golf simulator. We'll be in touch soon! No sales pitch and no obligation.</p>
+    <form action="https://formsubmit.co/sales@betterthanpargolf.com" method="POST">
+      <input type="hidden" name="_subject" value="New Better Than Par Golf Simulator Inquiry">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <div>
+        <label for="inquiry-name">Full Name *</label>
+        <input id="inquiry-name" type="text" name="name" autocomplete="name" required maxlength="120" placeholder="Your name">
+      </div>
+      <div>
+        <label for="inquiry-phone">Phone Number *</label>
+        <input id="inquiry-phone" type="tel" name="phone" autocomplete="tel" required maxlength="40" placeholder="Your phone number">
+      </div>
+      <div>
+        <label for="inquiry-email">Email Address *</label>
+        <input id="inquiry-email" type="email" name="email" autocomplete="email" required maxlength="254" placeholder="Your email address">
+      </div>
+      <div>
+        <label for="inquiry-description">Tell us about your project *</label>
+        <textarea id="inquiry-description" name="message" required maxlength="4000" placeholder="Tell us about your space, budget, equipment preferences, or what you're looking for in a golf simulator." style="height:140px;resize:vertical"></textarea>
+      </div>
+      <p class="mb-0 small">Your inquiry is processed through FormSubmit and sent to our sales team so we can respond to your request.</p>
+      <button type="submit">Submit Inquiry</button>
+    </form>
+    <p class="align-center mt-4 mb-0">Prefer to email us directly? <a href="mailto:sales@betterthanpargolf.com">sales@betterthanpargolf.com</a></p>
   </section>
 
   <section class="footer3 cid-uA6OdyRvGj">
