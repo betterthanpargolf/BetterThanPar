@@ -26,6 +26,19 @@
   </style>
 </head>
 <body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="pureplay-contrast" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -8 16 -8 0 0" result="colorMask"/>
+      <feComposite in="SourceGraphic" in2="colorMask" operator="in" result="originalGreen"/>
+      <feComponentTransfer in="SourceGraphic" result="darkened">
+        <feFuncR type="linear" slope="0.32"/>
+        <feFuncG type="linear" slope="0.32"/>
+        <feFuncB type="linear" slope="0.32"/>
+      </feComponentTransfer>
+      <feComposite in="darkened" in2="colorMask" operator="out" result="darkWordmark"/>
+      <feMerge><feMergeNode in="darkWordmark"/><feMergeNode in="originalGreen"/></feMerge>
+    </filter>
+  </svg>
   
   <section class="menu menu3 cid-uA6OdzVD1I">
     <nav class="navbar navbar-dropdown navbar-fixed-top navbar-expand-lg">
@@ -186,7 +199,7 @@
         <div class="col-12 col-md-6 col-lg-4">
           <div class="card product-card">
             <a href="https://pureplaygolf.com/" target="_blank" rel="noopener noreferrer">
-              <img src="https://pureplaygolf.com/images/pureplay-full-color-dark.svg" alt="Pureplay Golf" class="product-thumb">
+              <img src="https://pureplaygolf.com/images/pureplay-full-color-dark.svg" alt="Pureplay Golf" class="product-thumb" style="background:transparent;filter:url(#pureplay-contrast);">
             </a>
             <div class="card-body text-center">
               <h5 class="product-title">Pureplay</h5>
